@@ -1,0 +1,4 @@
+Baseline naming note:
+- SSC-kNN (proxy) is a fast practical surrogate, not exact SSC-OMP/ENSC.
+- LRR-ridge (proxy) is a fast practical surrogate, not exact nuclear-norm LRR.
+SSC-Lasso is included for small datasets as a sparse self-expression baseline.
